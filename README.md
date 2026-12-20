@@ -6,7 +6,7 @@ I build full-stack applications with clean code, continuously improving my progr
 ## 🛠️ Skills
 
 - **Backend:** C#, .NET, SQL, EF Core, REST APIs, ASP.NET Identity
-- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, TanStack Query, MUI
+- **Frontend:** HTML, CSS, Blazor, MudBlazor
 - **Tools:** Git, GitHub, Claude Code
 - **Architecture:** Layered Architecture, Repository Pattern, Result\<T\> Pattern, SOLID Principles
 
